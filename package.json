@@ -1,0 +1,26 @@
+{
+  "name": "tp_presencial",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "type":"module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rada863/tp_presencial.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rada863/tp_presencial/issues"
+  },
+  "homepage": "https://github.com/rada863/tp_presencial#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
